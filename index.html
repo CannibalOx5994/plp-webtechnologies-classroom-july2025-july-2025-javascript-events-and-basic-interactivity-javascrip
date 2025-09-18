@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Web Pages Assignment</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Interactive Web Pages with JavaScript</h1>
+
+  <!--  Part 1: Event Handling -->
+  <section>
+    <h2>Part 1: Event Handling</h2>
+    <button id="hoverBtn">Hover or Click Me</button>
+    <p id="hoverMessage"></p>
+    <input type="text" id="liveInput" placeholder="Type something...">
+    <p id="liveOutput"></p>
+  </section>
+
+  <!--  Part 2: Interactive Features -->
+  <section>
+    <h2>Part 2: Interactive Features</h2>
+
+    <!-- Light/Dark mode -->
+    <button id="modeToggle">Toggle Dark Mode</button>
+
+    <!-- Counter game -->
+    <div>
+      <p>Click Counter: <span id="counterValue">0</span></p>
+      <button id="incrementBtn">+1</button>
+      <button id="resetBtn">Reset</button>
+    </div>
+
+    <!-- FAQ Section -->
+    <div>
+      <h3 class="faq-question">What is JavaScript?</h3>
+      <p class="faq-answer hidden">JavaScript is a programming language used to add interactivity to web pages.</p>
+      <h3 class="faq-question">Why learn it?</h3>
+      <p class="faq-answer hidden">Because it powers nearly all interactive web experiences today!</p>
+    </div>
+  </section>
+
+  <!--  Part 3: Form Validation -->
+  <section>
+    <h2>Part 3: Form Validation</h2>
+    <form id="signupForm" novalidate>
+      <label>Name:</label>
+      <input type="text" id="name" required>
+      <small class="error" id="nameError"></small>
+
+      <label>Email:</label>
+      <input type="text" id="email" required>
+      <small class="error" id="emailError"></small>
+
+      <label>Password:</label>
+      <input type="password" id="password" required>
+      <small class="error" id="passwordError"></small>
+
+      <button type="submit">Sign Up</button>
+      <p id="formSuccess"></p>
+    </form>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
